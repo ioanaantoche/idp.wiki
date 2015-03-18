@@ -1,5 +1,7 @@
 Structura proiectului:
 
+https://docs.google.com/document/d/1-Dx-BA_boUj-0GnocJrLw7TT5y98rd2LBS8J7wARb10/edit?usp=sharing
+
 Descrierea ideii:
 cotextul este o retea distribuita de telefoane
 un dispozitiv mobil conectat la aceasta retea primeste intr-un interval destul de scurt (delta T) mai multe mesaje. El vrea sa joace rolul de filtrer in reteaua respectiva si sa trimita doar mesajul care descrie cel mai bine un anumit subiect. Pentru aceasta el va trimite catre un dispozitiv cu putere mare de calcul (in cazul nostru un cluster) setul de mesaje
